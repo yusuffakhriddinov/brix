@@ -13,6 +13,7 @@ export default function Home() {
     <>
       <Head>
         <meta name='robots' content='index' />
+        <meta name='deployment' content='v2' />
       </Head>
       <Hero />
       <LogoGrid />
